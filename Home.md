@@ -57,7 +57,7 @@ The project is split into two repositories:
 | Repository | Description |
 |---|---|
 | [`[Vitruv-UI-Methodologist](https://github.com/vitruv-tools/Vitruv-UI-Methodologist)`](https://github.com/vitruv-tools/Vitruv-UI-Methodologist) | React + TypeScript frontend (this repo) |
-| `methodologistUI-backend` | Spring Boot backend with PostgreSQL, Keycloak, and LSP process management |
+| [`[methodologistUI-backend](https://github.com/vitruv-tools/methodologistUI-backend)`] | Spring Boot backend with PostgreSQL, Keycloak, and LSP process management |
 
 The frontend communicates with the backend via a REST API and two WebSocket connections (one for the Reactions DSL LSP, one for the NeoJoin LSP).
 
