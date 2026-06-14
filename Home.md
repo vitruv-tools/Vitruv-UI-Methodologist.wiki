@@ -56,8 +56,8 @@ The project is split into two repositories:
 
 | Repository | Description |
 |---|---|
-| [`[Vitruv-UI-Methodologist](https://github.com/vitruv-tools/Vitruv-UI-Methodologist)`](https://github.com/vitruv-tools/Vitruv-UI-Methodologist) | React + TypeScript frontend (this repo) |
-| [`[methodologistUI-backend](https://github.com/vitruv-tools/methodologistUI-backend)`] | Spring Boot backend with PostgreSQL, Keycloak, and LSP process management |
+| <a href="https://github.com/vitruv-tools/Vitruv-UI-Methodologist">[Vitruv-UI-Methodologist]</a> | React + TypeScript frontend (this repo) |
+| <a href="https://github.com/vitruv-tools/methodologistUI-backend">[methodologistUI-backend]</a> | Spring Boot backend with PostgreSQL, Keycloak, and LSP process management |
 
 The frontend communicates with the backend via a REST API and WebSocket connections.
 
