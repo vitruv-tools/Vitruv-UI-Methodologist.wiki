@@ -11,7 +11,7 @@
 </ul>
 <hr>
 <h2>Who this tool is for</h2>
-<p>This tool is intended for methodologists at KIT who work with the Vitruvius framework and need a guided, visual interface rather than manual framework configuration. It does <strong>not</strong> require writing Java or interacting with Eclipse directly.</p>
+<p>This tool is intended for methodologists who work with the Vitruvius framework and need a guided, visual interface rather than manual framework configuration. It does <strong>not</strong> require writing Java or interacting with Eclipse directly.</p>
 <p>End users of the generated models (i.e. developers who consume the VSUM) are not the primary audience of this UI.</p>
 <hr>
 <h2>Repository structure</h2>
