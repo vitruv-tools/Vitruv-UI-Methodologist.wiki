@@ -14,14 +14,6 @@
 <p>This tool is intended for methodologists who work with the Vitruvius framework and need a guided, visual interface rather than manual framework configuration. It does <strong>not</strong> require writing Java or interacting with Eclipse directly.</p>
 <p>End users of the generated models (i.e. developers who consume the VSUM) are not the primary audience of this UI.</p>
 <hr>
-<h2>Repository structure</h2>
-<p>The project is split into two repositories:</p>
-
-Repository | Description
--- | --
-Vitruv-UI-Methodologist | React + TypeScript frontend (this repo)
-methodologistUI-backend | Spring Boot backend with PostgreSQL, Keycloak, and LSP process management
-
 
 <hr>
 <h2>Tech stack (overview)</h2>
