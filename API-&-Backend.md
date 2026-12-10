@@ -82,8 +82,11 @@ sequenceDiagram
 | `GET` | `/api/v1/vsums/{id}/details` | Get VSUM with metamodels and relations (canvas load) |
 | `PUT` | `/api/v1/vsums/{id}` | Rename a VSUM |
 | `PUT` | `/api/v1/vsums/{id}/sync-changes` | Save canvas state (metamodels + reaction edges) |
-| `GET` | `/api/v1/vsums/{id}/build/check` | Validate VSUM configuration |
-| `GET` | `/api/v1/vsums/{id}/build/artifact` | Build and download artifact as `.zip` |
+| `POST` | `/api/v1/vsums/{id}/builds` | Start an asynchronous build |
+| `GET` | `/api/v1/vsums/{id}/builds` | List the builds of a VSUM |
+| `GET` | `/api/v1/vsums/{id}/builds/{buildId}` | Get the state and result of a build |
+| `GET` | `/api/v1/vsums/{id}/builds/{buildId}/artifact` | Download the built JAR as `.zip` |
+| `GET` | `/api/v1/vsums/{id}/builds/{buildId}/bundle` | Download the easy deploy package as `.zip` |
 | `DELETE` | `/api/v1/vsums/{id}` | Soft-delete a VSUM |
 | `PUT` | `/api/v1/vsums/{id}/recovery` | Recover a soft-deleted VSUM |
 
